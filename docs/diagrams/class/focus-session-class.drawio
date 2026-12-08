@@ -1,0 +1,47 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="z-VHNpK8-SB2cd4dpmYZ">
+    <mxGraphModel dx="1269" dy="618" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;classDiagram\n    class FocusSession {\n        -id : string\n        -durationMinutes : number\n        -completedAt : Date\n        -taskId : string\n        -userId : string\n        +FocusSession(durationMinutes: number, completedAt: Date, userId: string, taskId: string)\n        +linkToTask(taskId: string) : void\n        +updateDuration(durationMinutes: number) : void\n    }&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="RAQ6YMKUVQfL41jGKJFK-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;FocusSession&lt;/b&gt;" mermaidId="n:FocusSession" mermaidBaseStyle="swimlane;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=48;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=light-dark(#ECECFF,#1f2020);whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;" mermaidBaseValue="&lt;b&gt;FocusSession&lt;/b&gt;" id="RAQ6YMKUVQfL41jGKJFK-2">
+          <mxCell parent="RAQ6YMKUVQfL41jGKJFK-1" style="swimlane;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=48;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=light-dark(#ECECFF,#1f2020);whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;" vertex="1">
+            <mxGeometry height="288" width="713" x="30" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="RAQ6YMKUVQfL41jGKJFK-3" parent="RAQ6YMKUVQfL41jGKJFK-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="-id : string" vertex="1">
+          <mxGeometry height="24" width="713" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="RAQ6YMKUVQfL41jGKJFK-4" parent="RAQ6YMKUVQfL41jGKJFK-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="-durationMinutes : number" vertex="1">
+          <mxGeometry height="24" width="713" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="RAQ6YMKUVQfL41jGKJFK-5" parent="RAQ6YMKUVQfL41jGKJFK-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="-completedAt : Date" vertex="1">
+          <mxGeometry height="24" width="713" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="RAQ6YMKUVQfL41jGKJFK-6" parent="RAQ6YMKUVQfL41jGKJFK-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="-taskId : string" vertex="1">
+          <mxGeometry height="24" width="713" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="RAQ6YMKUVQfL41jGKJFK-7" parent="RAQ6YMKUVQfL41jGKJFK-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="-userId : string" vertex="1">
+          <mxGeometry height="24" width="713" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="RAQ6YMKUVQfL41jGKJFK-8" parent="RAQ6YMKUVQfL41jGKJFK-2" style="line;strokeWidth=1;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1">
+          <mxGeometry height="24" width="713" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="RAQ6YMKUVQfL41jGKJFK-9" parent="RAQ6YMKUVQfL41jGKJFK-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="+FocusSession(durationMinutes: number, completedAt: Date, userId: string, taskId: string)" vertex="1">
+          <mxGeometry height="24" width="713" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="RAQ6YMKUVQfL41jGKJFK-10" parent="RAQ6YMKUVQfL41jGKJFK-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="+linkToTask(taskId: string) : void" vertex="1">
+          <mxGeometry height="24" width="713" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="RAQ6YMKUVQfL41jGKJFK-11" parent="RAQ6YMKUVQfL41jGKJFK-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="+updateDuration(durationMinutes: number) : void" vertex="1">
+          <mxGeometry height="24" width="713" y="252" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
