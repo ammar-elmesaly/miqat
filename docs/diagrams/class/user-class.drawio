@@ -1,0 +1,50 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="2mHVqgX90JDbzigz7v6J">
+    <mxGraphModel dx="1269" dy="618" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;classDiagram\n    class User {\n        -id : string\n        -email : string\n        -passwordHash : string\n        -fullName : string\n        -createdAt : Date\n        +User(email: string, passwordHash: string, fullName: string, createdAt: Date)\n        +updateProfile(fullName: string, email: string) : void\n        +changePassword(newPasswordHash: string) : void\n        +verifyPassword(password: string) : boolean\n    }&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="K1unZ76lpcK9rOYrN8gO-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;b&gt;User&lt;/b&gt;" mermaidId="n:User" mermaidBaseStyle="swimlane;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=48;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=light-dark(#ECECFF,#1f2020);whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;" mermaidBaseValue="&lt;b&gt;User&lt;/b&gt;" id="K1unZ76lpcK9rOYrN8gO-2">
+          <mxCell parent="K1unZ76lpcK9rOYrN8gO-1" style="swimlane;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=48;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=light-dark(#ECECFF,#1f2020);whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;" vertex="1">
+            <mxGeometry height="312" width="584" x="30" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="K1unZ76lpcK9rOYrN8gO-3" parent="K1unZ76lpcK9rOYrN8gO-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="-id : string" vertex="1">
+          <mxGeometry height="24" width="584" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="K1unZ76lpcK9rOYrN8gO-4" parent="K1unZ76lpcK9rOYrN8gO-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="-email : string" vertex="1">
+          <mxGeometry height="24" width="584" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="K1unZ76lpcK9rOYrN8gO-5" parent="K1unZ76lpcK9rOYrN8gO-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="-passwordHash : string" vertex="1">
+          <mxGeometry height="24" width="584" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="K1unZ76lpcK9rOYrN8gO-6" parent="K1unZ76lpcK9rOYrN8gO-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="-fullName : string" vertex="1">
+          <mxGeometry height="24" width="584" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="K1unZ76lpcK9rOYrN8gO-7" parent="K1unZ76lpcK9rOYrN8gO-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="-createdAt : Date" vertex="1">
+          <mxGeometry height="24" width="584" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="K1unZ76lpcK9rOYrN8gO-8" parent="K1unZ76lpcK9rOYrN8gO-2" style="line;strokeWidth=1;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1">
+          <mxGeometry height="24" width="584" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="K1unZ76lpcK9rOYrN8gO-9" parent="K1unZ76lpcK9rOYrN8gO-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="+User(email: string, passwordHash: string, fullName: string, createdAt: Date)" vertex="1">
+          <mxGeometry height="24" width="584" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="K1unZ76lpcK9rOYrN8gO-10" parent="K1unZ76lpcK9rOYrN8gO-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="+updateProfile(fullName: string, email: string) : void" vertex="1">
+          <mxGeometry height="24" width="584" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="K1unZ76lpcK9rOYrN8gO-11" parent="K1unZ76lpcK9rOYrN8gO-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="+changePassword(newPasswordHash: string) : void" vertex="1">
+          <mxGeometry height="24" width="584" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="K1unZ76lpcK9rOYrN8gO-12" parent="K1unZ76lpcK9rOYrN8gO-2" style="text;fontSize=16;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);" value="+verifyPassword(password: string) : boolean" vertex="1">
+          <mxGeometry height="24" width="584" y="276" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
