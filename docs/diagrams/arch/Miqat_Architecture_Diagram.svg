@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1130" viewBox="0 0 1600 1130" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L10,4.5 L0,9 Z" fill="#1E293B"/></marker></defs>
+<rect width="1600" height="1130" fill="#FFFFFF"/>
+<g id="header">
+<text x="42" y="50" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#0F172A" font-weight="700" >Miqat — Time Management Workspace</text>
+<text x="1558" y="54" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#475569" text-anchor="end" >System Architecture Diagram</text>
+</g>
+<g id="system">
+<rect id="system-box" x="290" y="84" width="1271" height="940" rx="16" fill="#F8FAFD" stroke="#94A3B8" stroke-width="2"/>
+<text x="307" y="100" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#0F172A" font-weight="700" >Miqat System</text>
+</g>
+<g id="user">
+<rect x="38" y="236" width="92" height="145" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+<circle cx="84" cy="281" r="8" fill="none" stroke="#64748B" stroke-width="1.5"/>
+<path d="M70,306 C70,295 98,295 98,306" fill="none" stroke="#64748B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="84" y="334" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1E293B" font-weight="700" text-anchor="middle" >User</text>
+</g>
+<g id="client-application">
+<rect x="312" y="125" width="267" height="877" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+<rect x="328" y="139" width="20" height="13" rx="0" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+<path d="M338,152 V156 M334,156 H342" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="354" y="144" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#1E3A8A" font-weight="700" >Client Application</text>
+<rect x="331" y="182" width="229" height="39" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.5"/>
+<text x="445.5" y="201.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1E3A8A" font-weight="700" text-anchor="middle" >Web UI / Mobile UI</text>
+<rect x="328" y="392" width="235" height="594" rx="10" fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="339" y="405" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1D4ED8" font-weight="700" >Client-side Components</text>
+<rect x="381" y="434" width="175" height="91" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+<rect x="394" y="451" width="18" height="15" rx="0" fill="none" stroke="#2563EB" stroke-width="1.4"/>
+<path d="M394,456 H412 M398,449 V453 M408,449 V453" fill="none" stroke="#2563EB" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="418" y="453" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1D4ED8" font-weight="700" >Agenda View</text>
+<text x="418" y="477" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569" >Daily / Weekly View</text>
+</g>
+<g id="focus-management">
+<rect x="370" y="819" width="811" height="172" rx="10" fill="none" stroke="#EA580C" stroke-width="1.8" stroke-dasharray="7 4"/>
+<text x="383" y="830" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#C2410C" font-weight="700" >Focus Management</text>
+<rect x="381" y="853" width="175" height="118" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<circle cx="403" cy="881" r="7" fill="none" stroke="#EA580C" stroke-width="1.5"/>
+<path d="M400,870 H406 M403,870 V874 M403,881 V877" fill="none" stroke="#EA580C" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="417" y="875" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#9A3412" font-weight="700" >Pomodoro Timer</text>
+<text x="417" y="899" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569" >Client-side Timer</text>
+<rect x="861" y="853" width="304" height="118" rx="8" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+<circle cx="885" cy="875" r="8" fill="none" stroke="#EA580C" stroke-width="1.5"/>
+<path d="M885,870 V875 L888,877" fill="none" stroke="#EA580C" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="902" y="873" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#9A3412" font-weight="700" >Focus Session Recording</text>
+<circle cx="903" cy="898" r="2.2" fill="#1E293B"/>
+<text x="914" y="898" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Record Completed Focus Sessions</text>
+<circle cx="903" cy="917" r="2.2" fill="#1E293B"/>
+<text x="914" y="917" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Persist Session Records</text>
+</g>
+<g id="project-management">
+<rect x="861" y="125" width="289" height="122" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+<path d="M875,141 H882 L884,144 H895 V157 H875 Z" fill="none" stroke="#10B981" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="902" y="144" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#065F46" font-weight="700" >Project Management</text>
+<circle cx="903" cy="171" r="2.2" fill="#1E293B"/>
+<text x="914" y="171" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Create Project</text>
+<circle cx="903" cy="190" r="2.2" fill="#1E293B"/>
+<text x="914" y="190" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Update Project</text>
+<circle cx="903" cy="209" r="2.2" fill="#1E293B"/>
+<text x="914" y="209" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Delete Project</text>
+</g>
+<g id="task-management">
+<rect x="861" y="305" width="305" height="220" rx="10" fill="#ECFEFF" stroke="#0891B2" stroke-width="2"/>
+<path d="M875,322 L877,324 L880,320 M883,322 H895 M875,328 L877,330 L880,326 M883,328 H895 M875,334 L877,336 L880,332 M883,334 H895" fill="none" stroke="#0891B2" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="902" y="325" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#155E75" font-weight="700" >Task Management</text>
+<circle cx="903" cy="353" r="2.2" fill="#1E293B"/>
+<text x="914" y="353" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Create Task</text>
+<circle cx="903" cy="372" r="2.2" fill="#1E293B"/>
+<text x="914" y="372" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Edit Task</text>
+<circle cx="903" cy="391" r="2.2" fill="#1E293B"/>
+<text x="914" y="391" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Delete Task</text>
+<circle cx="903" cy="410" r="2.2" fill="#1E293B"/>
+<text x="914" y="410" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Filter Tasks</text>
+</g>
+<g id="productivity-summary">
+<rect x="861" y="632" width="236" height="107" rx="10" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+<path d="M875,659 V651 H880 V659 Z M882,659 V646 H887 V659 Z M889,659 V643 H894 V659 Z" fill="none" stroke="#7C3AED" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="898" y="649" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#5B21B6" font-weight="700" >Productivity Summary</text>
+<circle cx="899" cy="674" r="2.2" fill="#1E293B"/>
+<text x="910" y="674" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Aggregate Metrics</text>
+<circle cx="899" cy="693" r="2.2" fill="#1E293B"/>
+<text x="910" y="693" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1E293B" >Prepare Dashboard Data</text>
+</g>
+<g id="database">
+<path d="M1394,397 V601 A76.5,24 0 0 0 1547,601 V397 Z" fill="#F1F5F9" stroke="#334155" stroke-width="2"/>
+<ellipse cx="1470.5" cy="397" rx="76.5" ry="24" fill="#F1F5F9" stroke="#334155" stroke-width="2"/>
+<path d="M1461,436 V449 A9,3.5 0 0 0 1479,449 V436 M1461,436 A9,3.5 0 0 1 1479,436 A9,3.5 0 0 1 1461,436" fill="none" stroke="#475569" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="1470" y="472" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#0F172A" font-weight="700" text-anchor="middle" >PostgreSQL</text>
+<text x="1470" y="491" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#0F172A" font-weight="700" text-anchor="middle" >Database</text>
+<text x="1470" y="518" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle" >Projects · Tasks</text>
+<text x="1470" y="536" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569" text-anchor="middle" >Focus Sessions</text>
+</g>
+<g id="legend">
+<rect x="290" y="1040" width="1271" height="53" rx="8" fill="#F8FAFD" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="307" y="1057" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1E293B" font-weight="700" >Legend:</text>
+<path d="M420,1066 H481" stroke="#1E293B" stroke-width="1.4" fill="none" marker-end="url(#arrow)"/>
+<text x="491" y="1064" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155" >Request / Response / Data Flow</text>
+<path d="M808,1066 H868" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="879" y="1064" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155" >Association / Relationship</text>
+<rect x="1157" y="1052" width="62" height="29" rx="6" fill="none" stroke="#EA580C" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="1230" y="1064" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#334155" >Functional Grouping</text>
+</g>
+<g id="connectors">
+<path d="M130,278 L312,278" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M312,343 L130,343" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M579,163 L861,163" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M861,217 L579,217" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1150,163 L1500,163 L1500,373" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1443,373 L1443,217 L1150,217" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1006,247 L1006,305" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M579,331 L861,331" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M861,373 L579,373" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M556,461 L861,461" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M861,503 L556,503" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1166,408 L1394,408" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1394,465 L1166,465" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M929,632 L929,525" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M990,525 L990,632" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M579,658 L861,658" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M861,712 L579,712" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M929,739 L929,853" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M992,853 L992,739" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1143,525 L1143,853" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M347,221 L347,910 L381,910" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M556,884 L861,884" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M861,940 L556,940" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1165,884 L1443,884 L1443,625" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1500,625 L1500,940 L1165,940" fill="none" stroke="#1E293B" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow)"/>
+</g>
+<g id="labels">
+<rect x="585" y="122.0" width="270" height="36" fill="#FFFFFF"/>
+<text x="720.0" y="132.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Project Request</text>
+<text x="720.0" y="147.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >(Create / Update / Delete)</text>
+<rect x="590" y="223.5" width="260" height="21" fill="#FFFFFF"/>
+<text x="720.0" y="234.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Project Operation Result</text>
+<rect x="1165" y="123.0" width="320" height="36" fill="#FFFFFF"/>
+<text x="1325.0" y="133.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Project Data + Create/Update/</text>
+<text x="1325.0" y="148.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Delete Operations</text>
+<rect x="1175" y="225.5" width="240" height="21" fill="#FFFFFF"/>
+<text x="1295.0" y="236.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Project Records / Operation Result</text>
+<rect x="1008" y="263.5" width="258" height="21" fill="#FFFFFF"/>
+<text x="1018" y="274.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" >Link to Project / Unlink or Remove</text>
+<rect x="585" y="288.0" width="270" height="36" fill="#FFFFFF"/>
+<text x="720.0" y="298.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Task Requests</text>
+<text x="720.0" y="313.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >(Create / Update / Delete / Filter)</text>
+<rect x="585" y="377.0" width="270" height="36" fill="#FFFFFF"/>
+<text x="720.0" y="387.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Task Operation Results /</text>
+<text x="720.0" y="402.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Task List / Filtered Task List</text>
+<rect x="585" y="418.0" width="270" height="36" fill="#FFFFFF"/>
+<text x="720.0" y="428.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Date Range Request</text>
+<text x="720.0" y="443.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >(From Date + To Date)</text>
+<rect x="585" y="506.0" width="270" height="36" fill="#FFFFFF"/>
+<text x="720.0" y="516.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Tasks within Selected Range</text>
+<text x="720.0" y="531.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >(Ordered by Due Date)</text>
+<rect x="1175" y="360.0" width="210" height="36" fill="#FFFFFF"/>
+<text x="1280.0" y="370.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Task Data + Create/Update/</text>
+<text x="1280.0" y="385.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Delete Operations / Queries</text>
+<rect x="1175" y="472.5" width="210" height="21" fill="#FFFFFF"/>
+<text x="1280.0" y="483.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Task Records / Query Results</text>
+<rect x="762" y="562.0" width="158" height="36" fill="#FFFFFF"/>
+<text x="918" y="572.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="end" >Task Metrics</text>
+<text x="918" y="587.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="end" >Request</text>
+<rect x="992" y="554.5" width="144" height="47" fill="#FFFFFF"/>
+<text x="1001" y="565.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" >Task Metrics Result</text>
+<text x="1001" y="579.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748B" font-style="italic" >Task Counts by Status +</text>
+<text x="1001" y="592.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748B" font-style="italic" >Completion Rate</text>
+<rect x="590" y="628.5" width="260" height="21" fill="#FFFFFF"/>
+<text x="720.0" y="639.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Productivity Summary Request</text>
+<rect x="590" y="718.5" width="260" height="21" fill="#FFFFFF"/>
+<text x="720.0" y="729.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Productivity Dashboard Data</text>
+<rect x="762" y="769.0" width="158" height="36" fill="#FFFFFF"/>
+<text x="918" y="779.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="end" >Focus Metrics</text>
+<text x="918" y="794.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="end" >Request</text>
+<rect x="992" y="761.5" width="144" height="47" fill="#FFFFFF"/>
+<text x="1001" y="772.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" >Focus Metrics Result</text>
+<text x="1001" y="786.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748B" font-style="italic" >Total Focus Duration +</text>
+<text x="1001" y="799.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748B" font-style="italic" >Number of Sessions</text>
+<rect x="1148" y="655.0" width="220" height="36" fill="#FFFFFF"/>
+<text x="1155" y="665.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" >Optional Task Association</text>
+<text x="1155" y="680.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" >(Task ID)</text>
+<rect x="585" y="839.0" width="270" height="34" fill="#FFFFFF"/>
+<text x="720.0" y="849.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Completed Focus Session Data</text>
+<text x="720.0" y="863.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748B" font-style="italic" text-anchor="middle" >Duration + Optional Task ID</text>
+<rect x="585" y="947.5" width="270" height="21" fill="#FFFFFF"/>
+<text x="720.0" y="958.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Save Confirmation / Session Summary</text>
+<rect x="1215" y="835.0" width="217" height="34" fill="#FFFFFF"/>
+<text x="1323.5" y="845.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Save Focus Session</text>
+<text x="1323.5" y="859.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#64748B" font-style="italic" text-anchor="middle" >User ID + Duration + Optional Task ID</text>
+<rect x="1217" y="948.5" width="235" height="21" fill="#FFFFFF"/>
+<text x="1334.5" y="959.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Saved Session Record / Save Result</text>
+<rect x="352" y="602.0" width="204" height="36" fill="#FFFFFF"/>
+<text x="359" y="612.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" >Start / Pause / Resume /</text>
+<text x="359" y="627.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" >Cancel Timer</text>
+<rect x="135" y="247.5" width="150" height="21" fill="#FFFFFF"/>
+<text x="210.0" y="258.0" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >User Actions / Input</text>
+<rect x="120" y="358.0" width="180" height="36" fill="#FFFFFF"/>
+<text x="210.0" y="368.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Operation Results / Views /</text>
+<text x="210.0" y="383.5" dy="0.35em" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1E293B" font-weight="700" text-anchor="middle" >Productivity Dashboard</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NTY3NDliMC0zOTQ4LTQ0MGMtYWU5MC0xNWFlYzkxZDYyYWQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJMoRDPq4Dxi2WFQQxRERGIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkM2I2NGEzYS02NDkyLTQ5ODYtODM4MC01YTdhZTc5YTZiZjJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDLvGVgw3itm59msh5pTAlQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggF38vNqz+ftrBVlEsnVl44HjD5VFHtar5INTmHXjKi2akZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHsdoPDH9hTvuokkf/0R1f4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDdsMUS/HcKaKqxWey/xuQjFtwz6RsjtTBLOiss3BUAUZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVioZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk1Njc0OWIwLTM5NDgtNDQwYy1hZTkwLTE1YWVjOTFkNjJhZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMxNzY2ZTZkLTgwM2UtNDlhMy1hYmQ2LTA4ZDg3NGFlZGVmMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAXfy82rP5+2sFWUSydWXjgeMPlUUe1qvkg1OYdeMqLZqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggRiRhASU9DkL9eD22Djpk7vuCiPFsdBu5D5xr6jyr4F2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggbOx4UWLfBtvm6tS0Yd/l4SykIuVHdJs/DyQxQTzSeGN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLuvFgRRd27rl6eCiZdgHCFLiTf9abpBzwAjm1y4+IHwRZgq1h2knlsshtvO04cR7QxQdl/3+C0uAboL/qHCk9A=</c2pa:manifest></metadata></svg>

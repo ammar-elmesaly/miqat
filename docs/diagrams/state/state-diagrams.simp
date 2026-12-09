@@ -104,6 +104,16 @@
         <phone-number />
         <description />
         <color>#00000000</color>
+        <working-schedule uid="ws-ffe33426774b4350af4aadab7dab7629" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+      <person id="">
+        <first-name />
+        <last-name>royal</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
       </person>
     </persons>
     <teams />
@@ -124,10 +134,10 @@
     </custom-types>
   </types>
   <items>
-    <item id="1275e253ba6846669bff30703eb693d8" cid="ELEM023" type="trigger" name="Update task" creator="" creation-date="11/24/2026 22:08:51">
+    <item id="1275e253ba6846669bff30703eb693d8" cid="ELEM023" type="trigger" name="Update task" creator="" creation-date="11/24/2026 22:08:51" visibility="undefined">
       <trigger />
     </item>
-    <item id="c610bc5f501249be8b98cb243add3d6f" cid="ELEM027" type="trigger" name="UPDATE TASK" creator="" creation-date="11/24/2026 22:11:57">
+    <item id="c610bc5f501249be8b98cb243add3d6f" cid="ELEM027" type="trigger" name="UPDATE TASK" creator="" creation-date="11/24/2026 22:11:57" visibility="undefined">
       <trigger />
     </item>
     <item id="606b5df0cf8441acb66266b5c8cb6210" cid="ELEM001" type="state-machine" name="StateMachineDiagram1" creator="" creation-date="11/24/2026 11:24:01" visibility="undefined">
@@ -139,17 +149,17 @@
     <item id="cf41c0d821f14fab952eae24202ae6ff" cid="ELEM005" type="trigger" creator="" creation-date="11/24/2026 11:31:41" visibility="undefined">
       <trigger />
     </item>
-    <item id="8f0112b8fdb842efb3f64bee015b3ae1" cid="ELEM022" type="trigger" name="Delete task" creator="" creation-date="11/24/2026 22:05:44">
+    <item id="8f0112b8fdb842efb3f64bee015b3ae1" cid="ELEM022" type="trigger" name="Delete task" creator="" creation-date="11/24/2026 22:05:44" visibility="undefined">
       <trigger />
     </item>
-    <item id="4ca79600e77e4cfa834c5411ef70fadf" cid="ELEM018" type="trigger" name="Update task status" creator="" creation-date="11/24/2026 22:04:14">
+    <item id="4ca79600e77e4cfa834c5411ef70fadf" cid="ELEM018" type="trigger" name="Update task status" creator="" creation-date="11/24/2026 22:04:14" visibility="undefined">
+      <trigger />
+    </item>
+    <item id="7036a57dde3c45c1bf248628fecac26c" cid="ELEM020" type="trigger" name="Return to Pending" creator="" creation-date="11/24/2026 22:04:41" visibility="undefined">
       <trigger />
     </item>
     <item id="8180980347954264933584ad7b1d0eaa" cid="CMT002" type="comment" name="Comment" creator="" creation-date="11/24/2026 22:09:40">
       <comment>requested status == PENDING</comment>
-    </item>
-    <item id="7036a57dde3c45c1bf248628fecac26c" cid="ELEM020" type="trigger" name="Return to Pending" creator="" creation-date="11/24/2026 22:04:41">
-      <trigger />
     </item>
     <item id="8954ca7bcc484ba68e59da49b0c1ecc1" cid="ELEM006" type="trigger" name="remainingTime = 00:00" creator="" creation-date="11/24/2026 11:31:45" visibility="undefined">
       <trigger />
@@ -167,15 +177,15 @@
         <actions />
       </state>
     </item>
+    <item id="fb63f1a0a3814a27a89c6b739485805c" cid="ELEM015" type="trigger" name="stopCountdown()" creator="" creation-date="11/24/2026 20:53:59" visibility="undefined">
+      <trigger />
+    </item>
     <item id="25ab4309964d4281b6a80d1147d02af1" cid="ST005" type="state" name="IN_PROGRESS" style-class="Flat Blue" creation-date="11/24/2026 22:00:21" visibility="undefined">
       <style class="Flat Blue" />
       <state composite="false" orthogonal="false" simple="false" submachine-state="false">
         <state-invariant />
         <actions />
       </state>
-    </item>
-    <item id="fb63f1a0a3814a27a89c6b739485805c" cid="ELEM015" type="trigger" name="stopCountdown()" creator="" creation-date="11/24/2026 20:53:59">
-      <trigger />
     </item>
   </items>
   <models>
@@ -192,7 +202,7 @@
       </meta>
       <abstract-items />
       <sub-models />
-      <diagram type="uml-statechart" id="p51b18647cd534ddeb3d8a5ab268502a1_436696984" name="Pomodoro timer" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-229,-27" model-ref="606b5df0cf8441acb66266b5c8cb6210">
+      <diagram type="uml-statechart" id="p51b18647cd534ddeb3d8a5ab268502a1_436696984" name="Pomodoro timer" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-270,-33" model-ref="606b5df0cf8441acb66266b5c8cb6210">
         <style>
           <background-color index="1" color="#FFFFFFFF" />
           <background-color index="2" color="#FFFFFFFF" />
@@ -209,7 +219,7 @@
           <version />
         </meta>
         <abstract-items>
-          <item id="c1b7392c2bba4496998381a112d63590" cid="ST004" type="state" name="Cancelled" style-class="Flat Red" owner="606b5df0cf8441acb66266b5c8cb6210" creator="" creation-date="11/24/2026 20:52:01">
+          <item id="c1b7392c2bba4496998381a112d63590" cid="ST004" type="state" name="Cancelled" style-class="Flat Red" owner="606b5df0cf8441acb66266b5c8cb6210" creator="" creation-date="11/24/2026 20:52:01" visibility="undefined">
             <style class="Flat Red" />
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
@@ -223,24 +233,24 @@
               <actions />
             </state>
           </item>
-          <item id="2b25f698a60a48b286ca9eee8fe811f7" cid="ELEM014" type="general-transition" creator="" creation-date="11/24/2026 20:53:39" from="c1b7392c2bba4496998381a112d63590" to="3dfc5a972227409fac898c1cfd9c6c9f" visibility="package">
-            <transition kind="internal">
-              <trigger ref="fb63f1a0a3814a27a89c6b739485805c" />
-            </transition>
-          </item>
           <item id="16487e37deaf4cdda0157729c39a673c" cid="FS001" type="final-state" name="FinalState1" owner="606b5df0cf8441acb66266b5c8cb6210" creator="" creation-date="11/24/2026 11:32:37" visibility="undefined">
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
               <actions />
             </state>
           </item>
-          <item id="5376c923ab3046f6a68198b51acc53a6" cid="ELEM012" type="general-transition" creator="" creation-date="11/24/2026 20:53:11" from="124cdeea75cd405c978277c056538327" to="c1b7392c2bba4496998381a112d63590" visibility="package">
+          <item id="2b25f698a60a48b286ca9eee8fe811f7" cid="ELEM014" type="general-transition" creator="" creation-date="11/24/2026 20:53:39" from="c1b7392c2bba4496998381a112d63590" to="3dfc5a972227409fac898c1cfd9c6c9f" visibility="package">
             <transition kind="internal">
-              <trigger ref="9ee6a07e00d4443d9f8b8c823e1ee8a1" />
+              <trigger ref="fb63f1a0a3814a27a89c6b739485805c" />
             </transition>
           </item>
           <item id="d19de8c1913c4c99a1109510d0a0e512" cid="ELEM002" type="general-transition" creator="" creation-date="11/24/2026 11:27:47" to="124cdeea75cd405c978277c056538327" visibility="package">
             <transition kind="internal" />
+          </item>
+          <item id="5376c923ab3046f6a68198b51acc53a6" cid="ELEM012" type="general-transition" creator="" creation-date="11/24/2026 20:53:11" from="124cdeea75cd405c978277c056538327" to="c1b7392c2bba4496998381a112d63590" visibility="package">
+            <transition kind="internal">
+              <trigger ref="9ee6a07e00d4443d9f8b8c823e1ee8a1" />
+            </transition>
           </item>
           <item id="25d5d175680a47cebfc6e46ffa6adab8" cid="IS003" type="initial-state" owner="606b5df0cf8441acb66266b5c8cb6210" creator="" creation-date="11/24/2026 11:29:07" visibility="undefined" />
           <item id="65d6d7d423974466af9bf6ba4fec335a" cid="ELEM008" type="general-transition" creator="" creation-date="11/24/2026 11:32:41" from="c82f9f8c4c2f4be986dcc16d0143d60a" to="16487e37deaf4cdda0157729c39a673c" visibility="package">
@@ -255,7 +265,7 @@
               <actions />
             </state>
           </item>
-          <item id="3dfc5a972227409fac898c1cfd9c6c9f" cid="FS002" type="final-state" name="FinalState2" owner="606b5df0cf8441acb66266b5c8cb6210" creator="" creation-date="11/24/2026 20:53:29">
+          <item id="3dfc5a972227409fac898c1cfd9c6c9f" cid="FS002" type="final-state" name="FinalState2" owner="606b5df0cf8441acb66266b5c8cb6210" creator="" creation-date="11/24/2026 20:53:29" visibility="undefined">
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
               <actions />
@@ -352,7 +362,7 @@
           <version />
         </meta>
         <abstract-items>
-          <item id="50b9f649a01c4b98bb02e71cfa3244f3" cid="ST006" type="state" name="State6" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:01:33">
+          <item id="50b9f649a01c4b98bb02e71cfa3244f3" cid="ST006" type="state" name="State6" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:01:33" visibility="undefined">
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
               <actions />
@@ -363,7 +373,7 @@
               <trigger ref="1275e253ba6846669bff30703eb693d8" />
             </transition>
           </item>
-          <item id="434309e1f4d844109bc4ece78e723289" cid="FS005" type="final-state" name="FinalState5" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:16:09">
+          <item id="434309e1f4d844109bc4ece78e723289" cid="FS005" type="final-state" name="FinalState5" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:16:09" visibility="undefined">
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
               <actions />
@@ -394,43 +404,43 @@
               <trigger ref="1275e253ba6846669bff30703eb693d8" />
             </transition>
           </item>
-          <item id="1b6bf3810d07406488f235acf5eb5036" cid="ELEM016" type="general-transition" creator="" creation-date="11/24/2026 22:01:24" from="aa7dba6c610c4b678f4890dcdf987a5c" to="56add019924f4cb292cb1dc108ffcc60" visibility="package">
-            <transition kind="internal" />
-          </item>
-          <item id="56add019924f4cb292cb1dc108ffcc60" cid="ST005" type="state" name="Pending" style-class="Flat Blue" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:00:21">
+          <item id="56add019924f4cb292cb1dc108ffcc60" cid="ST005" type="state" name="Pending" style-class="Flat Blue" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:00:21" visibility="undefined">
             <style class="Flat Blue" />
             <state composite="false" orthogonal="false" simple="false" submachine-state="false">
               <state-invariant />
               <actions />
             </state>
           </item>
+          <item id="1b6bf3810d07406488f235acf5eb5036" cid="ELEM016" type="general-transition" creator="" creation-date="11/24/2026 22:01:24" from="aa7dba6c610c4b678f4890dcdf987a5c" to="56add019924f4cb292cb1dc108ffcc60" visibility="package">
+            <transition kind="internal" />
+          </item>
           <item id="1bf55e4b3f7a4b3199e0274899c9ca7f" cid="ELEM021" type="general-transition" creator="" creation-date="11/24/2026 22:05:29" from="56add019924f4cb292cb1dc108ffcc60" to="9fbf2f9c58f24780ae21a23a96af2da8" visibility="package">
             <transition kind="internal">
               <trigger ref="8f0112b8fdb842efb3f64bee015b3ae1" />
             </transition>
+          </item>
+          <item id="9fbf2f9c58f24780ae21a23a96af2da8" cid="FS003" type="final-state" name="FinalState3" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:05:20" visibility="undefined">
+            <state composite="false" orthogonal="false" simple="false" submachine-state="false">
+              <state-invariant />
+              <actions />
+            </state>
           </item>
           <item id="11ffb37786244b4abaa398ee3353b020" cid="ELEM030" type="general-transition" creator="" creation-date="11/24/2026 22:16:19" from="ae3a8f5d3b1544c6a442792cc1e439dc" to="434309e1f4d844109bc4ece78e723289" visibility="package">
             <transition kind="internal">
               <trigger ref="8f0112b8fdb842efb3f64bee015b3ae1" />
             </transition>
           </item>
-          <item id="9fbf2f9c58f24780ae21a23a96af2da8" cid="FS003" type="final-state" name="FinalState3" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:05:20">
-            <state composite="false" orthogonal="false" simple="false" submachine-state="false">
-              <state-invariant />
-              <actions />
-            </state>
-          </item>
-          <item id="aa7dba6c610c4b678f4890dcdf987a5c" cid="IS004" type="initial-state" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:00:06" />
-          <item id="8e694d60a6b34c95b797f8d6be287bf6" cid="FS004" type="final-state" name="FinalState4" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:06:35">
-            <state composite="false" orthogonal="false" simple="false" submachine-state="false">
-              <state-invariant />
-              <actions />
-            </state>
-          </item>
+          <item id="aa7dba6c610c4b678f4890dcdf987a5c" cid="IS004" type="initial-state" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:00:06" visibility="undefined" />
           <item id="14dae7d46ea84a259e475119995423c9" cid="ELEM017" type="general-transition" creator="" creation-date="11/24/2026 22:02:40" from="56add019924f4cb292cb1dc108ffcc60" to="25ab4309964d4281b6a80d1147d02af1" visibility="package">
             <transition kind="internal">
               <trigger ref="4ca79600e77e4cfa834c5411ef70fadf" />
             </transition>
+          </item>
+          <item id="8e694d60a6b34c95b797f8d6be287bf6" cid="FS004" type="final-state" name="FinalState4" owner="fb73af18cc674da8a28bc23363e055e8" creator="" creation-date="11/24/2026 22:06:35" visibility="undefined">
+            <state composite="false" orthogonal="false" simple="false" submachine-state="false">
+              <state-invariant />
+              <actions />
+            </state>
           </item>
         </abstract-items>
         <layer id="b1dad79fae4e4a4e91b7175762abfbd9" name="Default" visible="true" enabled="true" locked="false">

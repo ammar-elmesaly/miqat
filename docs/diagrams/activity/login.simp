@@ -1,0 +1,310 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="15.21" multi-file="no" uid="simpbdec9ff450f340ddb4d91cfc016b691d" creation-date="11/25/2026 10:48:31">
+  <meta>
+    <name>Login</name>
+    <authors> royal</authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="initial-node" type="Initial Node" />
+        <value>1</value>
+      </counter>
+      <counter>
+        <item-type type-id="action" type="Action" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="activity-final-node" type="Activity Final Node" />
+        <value>1</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="initial-node" type="Initial Node" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="action" type="Action" />
+        <value>5</value>
+      </counter>
+      <counter>
+        <item-type type-id="control-flow" type="Control Flow" />
+        <value>12</value>
+      </counter>
+      <counter>
+        <item-type type-id="decision" type="Decision" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="merge" type="Merge" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="activity-final-node" type="Activity Final Node" />
+        <value>2</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlActivityDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields />
+  </counters>
+  <alias-groups />
+  <management uid="md-ae8dc149dd1f4e5294ccf3740ce3acaa" name="" task-id-sequence="0">
+    <working-schedule uid="ws-0c489e0373f44a59a289d7b08861fd81" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name>royal</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+        <working-schedule uid="ws-e50bdd5eb19f4ae4b009eb72f78a1ed9" hours="8" monday="8" tuesday="8" wednesday="8" thursday="8" friday="8" saturday="0" sunday="0" />
+      </person>
+      <person id="">
+        <first-name />
+        <last-name>royal</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-351a8c3d928a4e9498de598a7789f492" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types />
+    </custom-types>
+  </types>
+  <items />
+  <models>
+    <model id="p974ab67c9dbf4acdb6416b253b2ee870_287278503" name="Model1" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>11/25/2026 10:48:34</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-activity" id="pca88d215d9354d819e56e5ae0bdeeb44_893788288" name="Login" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="56,-24" zoom="0.9">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>11/25/2026 10:48:34</creation-date>
+          <change-date>12/03/2026 21:12:52</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="b649bbb2eb144eaf904b1c19b5f710e1" cid="ACT003" type="action" name="Display login error" style-class="Flat Red" creator="" creation-date="11/25/2026 10:53:37" visibility="undefined">
+            <style class="Flat Red" />
+            <action locally-reentrant="false" />
+          </item>
+          <item id="89e3bb86438d4d77ad39f874503c30d7" cid="ACT004" type="action" name="Navigate to Home Page" style-class="Flat Green" creator="" creation-date="11/25/2026 10:56:48" visibility="undefined">
+            <style class="Flat Green" />
+            <action locally-reentrant="false" />
+          </item>
+          <item id="0b0d7d0b8386405e810af638846af2c4" cid="AFN001" type="activity-final-node" creator="" creation-date="11/25/2026 10:57:45" visibility="undefined" />
+          <item id="d07a2f18d9dc4a5093a7027d4f010bb4" cid="ELEM006" type="control-flow" creator="" creation-date="11/25/2026 10:53:08" from="00a5483e3cf54ea1bd705edba8946383" to="bd101e1b4163474c8b767154fa4cc522" visibility="package" guard="" weight="">
+            <control-flow from="00a5483e3cf54ea1bd705edba8946383" to="bd101e1b4163474c8b767154fa4cc522" visibility="package" guard="" weight="" />
+          </item>
+          <item id="cdb9106bd0984a24aeb0ccb68285ad12" cid="ELEM011" type="control-flow" creator="" creation-date="11/25/2026 10:57:48" from="89e3bb86438d4d77ad39f874503c30d7" to="0b0d7d0b8386405e810af638846af2c4" visibility="package" guard="" weight="">
+            <control-flow from="89e3bb86438d4d77ad39f874503c30d7" to="0b0d7d0b8386405e810af638846af2c4" visibility="package" guard="" weight="" />
+          </item>
+          <item id="0ca629304c444d758ba5ecc3d62bf490" cid="ELEM003" type="control-flow" creator="" creation-date="11/25/2026 10:50:52" from="bd101e1b4163474c8b767154fa4cc522" visibility="package" guard="" weight="">
+            <control-flow from="bd101e1b4163474c8b767154fa4cc522" visibility="package" guard="" weight="" />
+          </item>
+          <item id="cb5cfea0136947f4b3db0764333d787c" cid="DC001" type="decision" name="Credentials valid ?" style-class="Flat Orange" creator="" creation-date="11/25/2026 10:51:23" visibility="undefined">
+            <style class="Flat Orange" />
+          </item>
+          <item id="00a5483e3cf54ea1bd705edba8946383" cid="IN001" type="initial-node" creator="" creation-date="11/25/2026 10:48:41" visibility="undefined" />
+          <item id="bd101e1b4163474c8b767154fa4cc522" cid="ACT001" type="action" name="Enter Credentials" style-class="Flat Yellow" creator="" creation-date="11/25/2026 10:48:48" visibility="undefined">
+            <style class="Flat Yellow" />
+            <action locally-reentrant="false" />
+          </item>
+          <item id="2f1e17a6bb8b4330be7562a761822d8d" cid="ELEM009" type="control-flow" creator="" creation-date="11/25/2026 10:54:33" from="b649bbb2eb144eaf904b1c19b5f710e1" to="bd101e1b4163474c8b767154fa4cc522" visibility="package" guard="" weight="">
+            <control-flow from="b649bbb2eb144eaf904b1c19b5f710e1" to="bd101e1b4163474c8b767154fa4cc522" visibility="package" guard="" weight="" />
+          </item>
+          <item id="76755a6731d54f9db9ef598b6d78f8c6" cid="ELEM010" type="control-flow" name="Valid" creator="" creation-date="11/25/2026 10:57:06" from="cb5cfea0136947f4b3db0764333d787c" to="89e3bb86438d4d77ad39f874503c30d7" visibility="package" guard="" weight="">
+            <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+              <text-style type="name" color="#80FF00" font="Segoe UI;11.25;B" />
+              <text-style type="part-header" color="#80FF00" font="Verdana;9;I" />
+              <text-style type="text" color="#80FF00" font="Segoe UI;9.75;" horizontal-alignment="left" />
+              <text-style type="tagged-value" color="#80FF00" font="Segoe UI;9.75;" />
+              <text-style type="stereotype" color="#80FF00" font="Segoe UI;9;I" />
+              <background type="solid" colors="#F2F2F2,#F2F2F2" />
+              <border color="#555555" width="2" />
+              <label-connector color="#80000000" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="3" glow-color="#FFFFFF" accuracy="0.9">
+                  <text-style type="name" color="#80FF00" font="Segoe UI;11.25;B" />
+                  <text-style type="part-header" color="#80FF00" font="Verdana;9;I" />
+                  <text-style type="text" color="#80FF00" font="Segoe UI;9.75;" horizontal-alignment="left" />
+                  <text-style type="tagged-value" color="#80FF00" font="Segoe UI;9.75;" />
+                  <text-style type="stereotype" color="#80FF00" font="Segoe UI;9;I" />
+                  <background type="solid" colors="#203D85,#203D85" />
+                  <border color="#203D85" width="2" />
+                  <label-connector color="#80000000" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <control-flow from="cb5cfea0136947f4b3db0764333d787c" to="89e3bb86438d4d77ad39f874503c30d7" visibility="package" guard="" weight="" />
+          </item>
+          <item id="b82cb4e3d1d04397a372c989e859ef55" cid="ACT002" type="action" name="Authenticate user Credentials" style-class="Flat Yellow" creator="" creation-date="11/25/2026 10:51:00" visibility="undefined">
+            <style class="Flat Yellow" />
+            <action locally-reentrant="false" />
+          </item>
+          <item id="2c72ab5fca2e4580a0fe169dd905c4ff" cid="ELEM004" type="control-flow" creator="" creation-date="11/25/2026 10:51:55" from="b82cb4e3d1d04397a372c989e859ef55" to="cb5cfea0136947f4b3db0764333d787c" visibility="package" guard="" weight="">
+            <control-flow from="b82cb4e3d1d04397a372c989e859ef55" to="cb5cfea0136947f4b3db0764333d787c" visibility="package" guard="" weight="" />
+          </item>
+          <item id="3c3b544cfae0476ab2adc4556f01db49" cid="ELEM008" type="control-flow" name="Invalid" creator="" creation-date="11/25/2026 10:54:10" from="cb5cfea0136947f4b3db0764333d787c" to="b649bbb2eb144eaf904b1c19b5f710e1" visibility="package" guard="" weight="">
+            <style style-name="Custom Style" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#3A555555" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" glow-color="#FFFFFF" accuracy="0.9">
+              <text-style type="name" color="#FF0000" font="Segoe UI;11.25;B" />
+              <text-style type="part-header" color="#FF0000" font="Verdana;9;I" />
+              <text-style type="text" color="#FF0000" font="Segoe UI;9.75;" horizontal-alignment="left" />
+              <text-style type="tagged-value" color="#FF0000" font="Segoe UI;9.75;" />
+              <text-style type="stereotype" color="#FF0000" font="Segoe UI;9;I" />
+              <background type="solid" colors="#F2F2F2,#F2F2F2" />
+              <border color="#555555" width="2" />
+              <label-connector color="#80000000" dash-style="Dash" />
+              <alternate-styles>
+                <alternate-style style-name="Alternate" shadow-type="smooth" shadow-offset="2,2" shadow-visible="true" shadow-color="#322A2A2A" shadow-radius="8" wrap-name-text="true" wrap-other-text="true" padding="2" margin="3" glow-color="#FFFFFF" accuracy="0.9">
+                  <text-style type="name" color="#FF0000" font="Segoe UI;11.25;B" />
+                  <text-style type="part-header" color="#FF0000" font="Verdana;9;I" />
+                  <text-style type="text" color="#FF0000" font="Segoe UI;9.75;" horizontal-alignment="left" />
+                  <text-style type="tagged-value" color="#FF0000" font="Segoe UI;9.75;" />
+                  <text-style type="stereotype" color="#FF0000" font="Segoe UI;9;I" />
+                  <background type="solid" colors="#203D85,#203D85" />
+                  <border color="#203D85" width="2" />
+                  <label-connector color="#80000000" dash-style="Dash" />
+                </alternate-style>
+              </alternate-styles>
+            </style>
+            <control-flow from="cb5cfea0136947f4b3db0764333d787c" to="b649bbb2eb144eaf904b1c19b5f710e1" visibility="package" guard="" weight="" />
+          </item>
+        </abstract-items>
+        <layer id="8a228e42fae24e22bd9d73e485f08d45" name="Default" visible="true" enabled="true" locked="false">
+          <item id="00a5483e3cf54ea1bd705edba8946383" iid="04c7b601771b40ccbd2f3409667a2a1d" creation-date="11/25/2026 10:48:41" order-index="0" type="entity">
+            <layout name-position="0,10" name-anchor="bottom" auto-anchor="true" label-attached="false" ax="447" ay="-50" awidth="25" aheight="25" x="447" y="-50" width="25" height="25" />
+          </item>
+          <item id="bd101e1b4163474c8b767154fa4cc522" iid="cfbb4bb34a544474b3cd59f8a5229491" creation-date="11/25/2026 10:48:48" order-index="1" type="entity">
+            <layout ax="390" ay="116" awidth="139" aheight="50" x="390" y="116" width="139" height="50" expanded="390,116,139,50" collapsed="0,0,0,0" />
+          </item>
+          <item id="0ca629304c444d758ba5ecc3d62bf490" iid="9f0ec9b1e0bb480f81b1f5c144d98b5a" creation-date="11/25/2026 10:50:52" order-index="3" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-to-fields="false" auto-path="" x1="460" y1="166" x2="460" y2="222" start-border-pos="0.6241007194244604" end-border-pos="-1" start-local-pos="70" name-position="0,20">
+              <points>
+                <point x="460" y="166" />
+                <point x="460" y="222" />
+              </points>
+            </layout>
+            <relation from="bd101e1b4163474c8b767154fa4cc522" from-iid="cfbb4bb34a544474b3cd59f8a5229491" />
+          </item>
+          <item id="b82cb4e3d1d04397a372c989e859ef55" iid="1b16612c4f364ba2b966cb296520e20a" creation-date="11/25/2026 10:51:00" order-index="4" type="entity">
+            <layout ax="345" ay="231" awidth="229" aheight="50" x="345" y="231" width="100" height="50" expanded="345,231,229,50" collapsed="0,0,0,0" />
+          </item>
+          <item id="cb5cfea0136947f4b3db0764333d787c" iid="3a1d262d5e4240abb459dd3d8afe189a" creation-date="11/25/2026 10:51:23" order-index="5" type="entity">
+            <layout name-position="4,-2.086914" name-anchor="toelement" auto-anchor="true" label-attached="false" ax="365" ay="346" awidth="189" aheight="60" x="365" y="346" width="189" height="60" />
+          </item>
+          <item id="2c72ab5fca2e4580a0fe169dd905c4ff" iid="a5ea859244164c29be485297c67a685e" creation-date="11/25/2026 10:51:55" order-index="6" type="relation">
+            <layout line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="460" y1="281" x2="459" y2="346" start-border-pos="0.6244541484716157" end-border-pos="0.12433862433862433" start-local-pos="115" end-local-pos="94" name-position="0,20">
+              <points>
+                <point x="460" y="281" />
+                <point x="459" y="346" />
+              </points>
+            </layout>
+            <relation from="b82cb4e3d1d04397a372c989e859ef55" from-iid="1b16612c4f364ba2b966cb296520e20a" to="cb5cfea0136947f4b3db0764333d787c" to-iid="3a1d262d5e4240abb459dd3d8afe189a" />
+          </item>
+          <item id="d07a2f18d9dc4a5093a7027d4f010bb4" iid="aad0f7a4c7734f33abf026afd8574281" creation-date="11/25/2026 10:53:08" order-index="8" type="relation">
+            <layout line-style="oblique" lock-end-point="true" lock-to-fields="false" auto-path="" x1="460" y1="-25" x2="460" y2="116" start-border-pos="0.62" end-border-pos="0.1258992850780487" end-local-pos="70" name-position="0,20">
+              <points>
+                <point x="460" y="-25" />
+                <point x="460" y="116" />
+              </points>
+            </layout>
+            <relation from="00a5483e3cf54ea1bd705edba8946383" from-iid="04c7b601771b40ccbd2f3409667a2a1d" to="bd101e1b4163474c8b767154fa4cc522" to-iid="cfbb4bb34a544474b3cd59f8a5229491" />
+          </item>
+          <item id="b649bbb2eb144eaf904b1c19b5f710e1" iid="5217ad88186544d4bcb8bc2109056653" creation-date="11/25/2026 10:53:37" order-index="10" type="entity">
+            <layout ax="597" ay="469" awidth="153" aheight="50" x="597" y="469" width="153" height="50" expanded="597,469,153,50" collapsed="0,0,0,0" />
+          </item>
+          <item id="3c3b544cfae0476ab2adc4556f01db49" iid="44b5a86c28be45bd86993e945bb36f45" creation-date="11/25/2026 10:54:10" order-index="11" type="relation">
+            <layout line-style="oblique" start-auto-side="false" lock-start-point="true" lock-to-fields="false" auto-path="" x1="554" y1="376" x2="674" y2="469" start-border-pos="0.375" end-border-pos="0.12581699346405228" start-local-pos="30" name-position="-39,-32">
+              <points>
+                <point x="554" y="376" />
+                <point x="674.5" y="376" />
+                <point x="674" y="469" />
+              </points>
+            </layout>
+            <relation from="cb5cfea0136947f4b3db0764333d787c" from-iid="3a1d262d5e4240abb459dd3d8afe189a" to="b649bbb2eb144eaf904b1c19b5f710e1" to-iid="5217ad88186544d4bcb8bc2109056653" />
+          </item>
+          <item id="2f1e17a6bb8b4330be7562a761822d8d" iid="0015a2717bb345eaac04ecf938de027e" creation-date="11/25/2026 10:54:33" order-index="12" type="relation">
+            <layout line-style="oblique" start-auto-side="false" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="750" y1="494" x2="529" y2="131" start-border-pos="0.375" end-border-pos="0.32500000298023224" start-local-pos="25" end-local-pos="15" name-position="27,-18">
+              <points>
+                <point x="750" y="494" />
+                <point x="915" y="494" />
+                <point x="914" y="133" />
+                <point x="529" y="131" />
+              </points>
+            </layout>
+            <relation from="b649bbb2eb144eaf904b1c19b5f710e1" from-iid="5217ad88186544d4bcb8bc2109056653" to="bd101e1b4163474c8b767154fa4cc522" to-iid="cfbb4bb34a544474b3cd59f8a5229491" />
+          </item>
+          <item id="89e3bb86438d4d77ad39f874503c30d7" iid="99b5319f4ec84783907f60ba842028c6" creation-date="11/25/2026 10:56:48" order-index="13" type="entity">
+            <layout ax="184" ay="471" awidth="194.5" aheight="50" x="184" y="471" width="194.5" height="50" expanded="184,471,194.5,50" collapsed="0,0,0,0" />
+          </item>
+          <item id="76755a6731d54f9db9ef598b6d78f8c6" iid="5c68406829dd47399e7fe5903210cd8c" creation-date="11/25/2026 10:57:06" order-index="14" type="relation">
+            <layout line-style="oblique" start-auto-side="false" lock-start-point="true" lock-to-fields="false" auto-path="" x1="365" y1="376" x2="281" y2="471" start-border-pos="0.875" end-border-pos="0.12467866323907455" start-local-pos="30" name-position="47,-24">
+              <points>
+                <point x="365" y="376" />
+                <point x="281.25" y="377" />
+                <point x="281" y="471" />
+              </points>
+            </layout>
+            <relation from="cb5cfea0136947f4b3db0764333d787c" from-iid="3a1d262d5e4240abb459dd3d8afe189a" to="89e3bb86438d4d77ad39f874503c30d7" to-iid="99b5319f4ec84783907f60ba842028c6" />
+          </item>
+          <item id="0b0d7d0b8386405e810af638846af2c4" iid="93251844123b473f94e4ed106e3b8c17" creation-date="11/25/2026 10:57:45" order-index="15" type="entity">
+            <layout name-position="0,10" name-anchor="bottom" auto-anchor="true" label-attached="false" ax="268.75" ay="560" awidth="25" aheight="25" x="268" y="560" width="25" height="25" />
+          </item>
+          <item id="cdb9106bd0984a24aeb0ccb68285ad12" iid="2df25963d9354c1d90fdef488a9e33bc" creation-date="11/25/2026 10:57:48" order-index="16" type="relation">
+            <layout line-style="oblique" lock-to-fields="false" auto-path="" x1="281" y1="521" x2="281" y2="560" start-border-pos="0.6253213367609254" end-border-pos="0.1225" name-position="0,20">
+              <points>
+                <point x="281" y="521" />
+                <point x="281" y="560" />
+              </points>
+            </layout>
+            <relation from="89e3bb86438d4d77ad39f874503c30d7" from-iid="99b5319f4ec84783907f60ba842028c6" to="0b0d7d0b8386405e810af638846af2c4" to-iid="93251844123b473f94e4ed106e3b8c17" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>
